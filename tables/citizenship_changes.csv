@@ -1,0 +1,62 @@
+original,cleaned,rows,rule
+S Korea,South Korea,722,renamed
+S Africa,South Africa,112,renamed
+W Germany,Germany,53,renamed
+Macedonia,North Macedonia,6,renamed
+Bosnia-Herzegovina,Bosnia and Herzegovina,3,renamed
+S Africa/Zambia,South Africa,4,dual → first listed + renamed
+W Germany/Iran,Germany,3,dual → first listed + renamed
+Bosnia-Herzegovina/USA,Bosnia and Herzegovina,2,dual → first listed + renamed
+Ireland/UK,Ireland,7,dual → first listed
+USA/UK,USA,7,dual → first listed
+UK/USA,UK,4,dual → first listed
+New Zealand/Australia,New Zealand,4,dual → first listed
+USA/Ireland,USA,4,dual → first listed
+Nepal/Australia,Nepal,3,dual → first listed
+USA/Poland,USA,3,dual → first listed
+USA/Canada,USA,3,dual → first listed
+USA/Switzerland,USA,3,dual → first listed
+USA/Ethiopia,USA,2,dual → first listed
+Turkey/USA,Turkey,2,dual → first listed
+UK/Canada,UK,2,dual → first listed
+UK/Nepal,UK,2,dual → first listed
+UK/India,UK,2,dual → first listed
+Argentina/Canada,Argentina,2,dual → first listed
+France/USA,France,2,dual → first listed
+Nepal/India,Nepal,2,dual → first listed
+France/Algeria,France,1,dual → first listed
+Egypt/UK,Egypt,1,dual → first listed
+Australia/USA,Australia,1,dual → first listed
+Australia/New Zealand,Australia,1,dual → first listed
+Poland/Canada,Poland,1,dual → first listed
+Russia/Kazakhstan,Russia,1,dual → first listed
+New Zealand/UK,New Zealand,1,dual → first listed
+Paraguay/Germany,Paraguay,1,dual → first listed
+India/Nepal,India,1,dual → first listed
+France/Switzerland,France,1,dual → first listed
+Japan/China,Japan,1,dual → first listed
+Nepal/Canada,Nepal,1,dual → first listed
+Azerbaijan/Russia,Azerbaijan,1,dual → first listed
+Canada/Macedonia,Canada,1,dual → first listed
+Canada/UK,Canada,1,dual → first listed
+Canada/USA,Canada,1,dual → first listed
+China/USA,China,1,dual → first listed
+Ecuador/Germany,Ecuador,1,dual → first listed
+Serbia/Jordan,Serbia,1,dual → first listed
+Saudi Arabia/USA,Saudi Arabia,1,dual → first listed
+UK/Kenya,UK,1,dual → first listed
+UK/Iceland,UK,1,dual → first listed
+UK/Australia,UK,1,dual → first listed
+UK/Bangladesh,UK,1,dual → first listed
+Slovakia/USA,Slovakia,1,dual → first listed
+Spain/Brazil,Spain,1,dual → first listed
+Spain/USA,Spain,1,dual → first listed
+Switzerland/Greece,Switzerland,1,dual → first listed
+Singapore/Malaysia,Singapore,1,dual → first listed
+USA/Dominican Republic,USA,1,dual → first listed
+UK/S Africa,UK,1,dual → first listed
+USA/Brazil,USA,1,dual → first listed
+UK/Russia,UK,1,dual → first listed
+USA/China,USA,1,dual → first listed
+USA/Romania,USA,1,dual → first listed
+USA/Jamaica,USA,1,dual → first listed

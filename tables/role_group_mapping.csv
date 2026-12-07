@@ -1,0 +1,301 @@
+expedition_role,role_group,rows
+BC Manager,Base camp & support,177
+Support,Base camp & support,22
+Radio Operator,Base camp & support,13
+Support Climber,Base camp & support,13
+BC Support,Base camp & support,12
+ABC Manager,Base camp & support,8
+Support Member,Base camp & support,7
+Support Member (S),Base camp & support,7
+BC Cook,Base camp & support,6
+BC Staff,Base camp & support,6
+Exp Cook,Base camp & support,6
+Advisor,Base camp & support,5
+BC Administration,Base camp & support,5
+Cook,Base camp & support,5
+Climbing Advisor,Base camp & support,4
+Helicopter Tech,Base camp & support,4
+Liaison Officer,Base camp & support,4
+Signal Officer,Base camp & support,4
+Support Member (S side),Base camp & support,4
+BC Assistant,Base camp & support,3
+BC Kitchen Staff,Base camp & support,3
+Business Manager,Base camp & support,3
+General Manager,Base camp & support,3
+Interpreter,Base camp & support,3
+Support Member (N side),Base camp & support,3
+Technical Advisor,Base camp & support,3
+Transport Officer,Base camp & support,3
+ABC Staff,Base camp & support,2
+Assistant,Base camp & support,2
+BC Communications Mgr,Base camp & support,2
+BC/ABC Mgr,Base camp & support,2
+C1 Manager,Base camp & support,2
+C2 Cook,Base camp & support,2
+Communications,Base camp & support,2
+Exp Manager,Base camp & support,2
+Radio Technician,Base camp & support,2
+Trainer,Base camp & support,2
+ABC Cook,Base camp & support,1
+Admin support,Base camp & support,1
+Advance BC Manager,Base camp & support,1
+Assistant BC Mgr,Base camp & support,1
+Asst BC Manager,Base camp & support,1
+BC Chef,Base camp & support,1
+BC Food Manager,Base camp & support,1
+BC Mgr,Base camp & support,1
+BC Mgr (for Klein),Base camp & support,1
+BC Mgr/Cameraman,Base camp & support,1
+BC Support/Cameraman,Base camp & support,1
+BC Technician,Base camp & support,1
+Camp Manager,Base camp & support,1
+Cash Director,Base camp & support,1
+Communications Mgr,Base camp & support,1
+Communications Officer,Base camp & support,1
+Communications staff,Base camp & support,1
+Exp Advisor,Base camp & support,1
+Exp Satellite Engineer,Base camp & support,1
+Exp Trainer,Base camp & support,1
+Food Manager,Base camp & support,1
+General Affairs,Base camp & support,1
+Gurkha Officer,Base camp & support,1
+Kitchen Staff,Base camp & support,1
+Logistics Supervisor,Base camp & support,1
+Manager,Base camp & support,1
+Programme Director,Base camp & support,1
+Radio Officer,Base camp & support,1
+Radio Operator (BC),Base camp & support,1
+Secretary,Base camp & support,1
+Staff,Base camp & support,1
+Staff Member,Base camp & support,1
+Technical Manager,Base camp & support,1
+Transport,Base camp & support,1
+Transport Manager,Base camp & support,1
+Winch Operator at C1,Base camp & support,1
+Climber,Climber,10797
+Climbing Guide,Climber,86
+Member,Climber,70
+Climber (torch),Climber,49
+Climber (S),Climber,37
+Climber (N),Climber,27
+Climber (CCTV),Climber,22
+Climber (Lhotse),Climber,15
+Climber/Cleaner,Climber,14
+Climber/Guide,Climber,12
+Everest Climber,Climber,12
+Climber (rope team),Climber,11
+Member (ABC/N Col),Climber,11
+Climber (N Face),Climber,10
+Climber (NE Ridge),Climber,9
+Climber (W Ridge),Climber,9
+Climber/Cameraman,Climber,9
+Climber (SW Face),Climber,8
+Climber/Exp Doctor,Climber,8
+Assistant Guide,Climber,6
+Climber (Film Team),Climber,6
+Climber (support),Climber,6
+Climber (Dinner),Climber,5
+Climber (security),Climber,5
+Assoc Member (S),Climber,4
+Climber (Grp 1),Climber,4
+Climber (Grp 2),Climber,4
+Climber (N Col),Climber,4
+Climbing Guide (Pvt)_,Climber,4
+Assoc Member (N),Climber,2
+Climber (BC/ABC staff),Climber,2
+Climber (C2 only),Climber,2
+Climber (unofficial),Climber,2
+Climber/BC Manager,Climber,2
+Climber (Autonomous),Climber,1
+Climber (Pvt),Climber,1
+Climber (torchbear 4),Climber,1
+Climber (torchbearer 1),Climber,1
+Climber (torchbearer 5),Climber,1
+Climber (torchlighter),Climber,1
+Climber (with Arnot),Climber,1
+Climber/Coach,Climber,1
+Climber/Cyclist,Climber,1
+Climber/Exp Doctor ?,Climber,1
+Climber/Exp Secretary,Climber,1
+Climber/Film Crew,Climber,1
+Climber/Journalist,Climber,1
+Climber/Research,Climber,1
+Climber/Scientist,Climber,1
+Climber/Transport,Climber,1
+Climber/Trek Guide,Climber,1
+Climbing Guide (Grp 1),Climber,1
+Everest-Lhotse Climber,Climber,1
+Exp Guide,Climber,1
+Member/Instructor,Climber,1
+H-A Worker,Hired high-altitude staff,6212
+H-A Assistant,Hired high-altitude staff,277
+Sirdar,Hired high-altitude staff,120
+Rope Team,Hired high-altitude staff,25
+H-A Rope-Fixer,Hired high-altitude staff,15
+Climbing Sirdar,Hired high-altitude staff,7
+H-A Cameraman,Hired high-altitude staff,5
+H-A Cook,Hired high-altitude staff,5
+Icefall Doctor,Hired high-altitude staff,4
+Kitchen Boy,Hired high-altitude staff,4
+Ladder Removal,Hired high-altitude staff,4
+Porter,Hired high-altitude staff,4
+H-A Worker (Cook),Hired high-altitude staff,3
+Rope Team/H-A Assistant,Hired high-altitude staff,3
+Assistant Sirdar,Hired high-altitude staff,2
+Sirdar/Climbing Ldr,Hired high-altitude staff,2
+2nd Sirdar,Hired high-altitude staff,1
+BC Sirdar,Hired high-altitude staff,1
+Climber Sirdar,Hired high-altitude staff,1
+H-A Assistand,Hired high-altitude staff,1
+H-A Exp Doctor,Hired high-altitude staff,1
+H-A WOrker,Hired high-altitude staff,1
+H-A Worder,Hired high-altitude staff,1
+H-A Worker (C4 Mgr),Hired high-altitude staff,1
+H-A Worker/Kitchen Boy,Hired high-altitude staff,1
+HA-Cook,Hired high-altitude staff,1
+Naike,Hired high-altitude staff,1
+Leader,Leadership,2061
+Deputy Leader,Leadership,337
+Climbing Leader,Leadership,110
+Co-Leader,Leadership,67
+General Leader,Leadership,15
+Assistant Leader,Leadership,13
+Leader/Exp Doctor,Leadership,12
+Leader/BC Manager,Leadership,5
+Co-Deputy Leader,Leadership,3
+Deputy Gen Ldr,Leadership,3
+2nd Deputy Leader,Leadership,2
+Climbing Ldr (N),Leadership,2
+Climbing Ldr (S),Leadership,2
+Dep Leader/Exp Doctor,Leadership,2
+Deputy Climbing Leader,Leadership,2
+Deputy Leader/Guide,Leadership,2
+Leader (Nominal),Leadership,2
+Team Leader (N),Leadership,2
+Team Leader (S),Leadership,2
+Advance Team Leader,Leadership,1
+Army Leader (S),Leadership,1
+Base Camp Leader,Leadership,1
+Climb Ldr (torchbearer 2),Leadership,1
+Climb Ldr (torchbearer 3),Leadership,1
+Climbing Ldr (N Face),Leadership,1
+Climbing Ldr (NE Ridge),Leadership,1
+Climbing Leader (Lhotse),Leadership,1
+Commandant,Leadership,1
+Commander General,Leadership,1
+Convenor/Organizer,Leadership,1
+Dep Climbing Ldr (N),Leadership,1
+Dep Climbing Ldr (S),Leadership,1
+Dep Climbing Leader,Leadership,1
+Dep Ldr Scientist,Leadership,1
+Dep Leader & BC Manager,Leadership,1
+Dep Leader (Film Team),Leadership,1
+Deputy Ldr (N Face),Leadership,1
+Deputy Ldr (NE Ridge),Leadership,1
+Deputy Ldr/Climbing Ldr,Leadership,1
+Deputy Ldr/Exp Doctor,Leadership,1
+Deputy Ldr/Exp Mgr,Leadership,1
+Deputy Leader (French),Leadership,1
+Deputy Leader I/QM,Leadership,1
+Deputy Leader II,Leadership,1
+Deputy Leader III,Leadership,1
+Deputy Leader/BC Mgr,Leadership,1
+Deputy Leader?,Leadership,1
+Exp Commandant,Leadership,1
+Exp Commander,Leadership,1
+Exp Leader,Leadership,1
+Exp President,Leadership,1
+Face Leader,Leadership,1
+Honorary Leader,Leadership,1
+Leader (American),Leadership,1
+Leader (BC only),Leadership,1
+Leader (Honorable),Leadership,1
+Leader (N),Leadership,1
+Leader (North side),Leadership,1
+Leader (S),Leadership,1
+Leader (South side),Leadership,1
+Leader (Tibetan Staff),Leadership,1
+Leader Scientist,Leadership,1
+"Leader, Exp Doctor",Leadership,1
+"Leader, Organizer",Leadership,1
+"Leader, Speed Climber",Leadership,1
+Leader/BC Mgr,Leadership,1
+Leader/Exp Mgr,Leadership,1
+Leader/Instructor,Leadership,1
+Leader/Journalist,Leadership,1
+Organizer,Leadership,1
+President,Leadership,1
+Ski Team Leader,Leadership,1
+Standing V. Pres,Leadership,1
+Vice Leader,Leadership,1
+Film Team,Media,85
+Cameraman,Media,36
+Journalist,Media,30
+Reporter,Media,13
+Film team,Media,9
+Photographer,Media,9
+Movie Team,Media,8
+TV & Radio Team,Media,7
+Cinematographer,Media,6
+Film Crew,Media,4
+TV Cameraman,Media,4
+Reporter Team,Media,3
+Exp Photographer,Media,2
+Photo Team,Media,2
+Staff Photographer,Media,2
+Assistant Cameraman,Media,1
+BBC Producer,Media,1
+Exp TV Director,Media,1
+Film Support,Media,1
+Film Team (NE Ridge),Media,1
+Film Team Liaison,Media,1
+Film Team/Exp Doctor,Media,1
+Journalist at BC,Media,1
+Media Coordinator,Media,1
+PR & media manager,Media,1
+Press Correspondent,Media,1
+Press Director,Media,1
+Press Officer,Media,1
+"Producer, Director",Media,1
+Staff Writer,Media,1
+TV Director,Media,1
+TV Film Team,Media,1
+TV Producer,Media,1
+TV Reporter,Media,1
+Video Editor,Media,1
+Exp Doctor,Medical & science,389
+Scientist,Medical & science,12
+Research,Medical & science,7
+Scientific Team,Medical & science,7
+Climbing Scientist,Medical & science,6
+Medical Research,Medical & science,5
+Medical Team,Medical & science,4
+Exp Doctor (S),Medical & science,3
+Meteorologist,Medical & science,3
+Researcher,Medical & science,3
+2nd Exp Doctor,Medical & science,2
+Exp Doctor/Researcher,Medical & science,2
+Surveyor,Medical & science,2
+BC Nurse,Medical & science,1
+Exp Doctor (C2 only),Medical & science,1
+Exp Doctor (N side),Medical & science,1
+Exp Doctor (NE Ridge),Medical & science,1
+Exp Doctor (S side),Medical & science,1
+Exp Doctor (SW Face),Medical & science,1
+Exp Doctor (W Ridge),Medical & science,1
+Exp Doctor 1,Medical & science,1
+Exp Doctor 2,Medical & science,1
+Exp Doctor/BC Manager,Medical & science,1
+High-Altitude Doctor,Medical & science,1
+Nurse (S side),Medical & science,1
+Physiologist,Medical & science,1
+Trekker,Other,11
+Hang-glider Pilot,Other,2
+Non-Climber,Other,2
+Skiing Demonstrator,Other,2
+Trekker (non-member),Other,2
+Exp Artist,Other,1
+Historian,Other,1
+Ski Team,Other,1
+Team Historian,Other,1
+,Unknown,3

@@ -1,0 +1,113 @@
+country,expeditions,climbers,hired_staff,summits,deaths,success_rate_pct,death_rate_pct,low_sample
+Nepal,1512,6845,6322,4860,120,71.0,1.75,False
+USA,568,2485,0,891,15,35.86,0.6,False
+UK,388,1472,0,470,18,31.93,1.22,False
+China,132,1257,365,741,11,58.95,0.88,False
+India,189,1229,42,536,25,43.61,2.03,False
+Japan,197,1026,0,253,19,24.66,1.85,False
+South Korea,90,722,0,135,11,18.7,1.52,False
+Spain,137,624,0,102,5,16.35,0.8,False
+France,170,541,0,130,6,24.03,1.11,False
+Russia,66,418,0,209,8,50.0,1.91,False
+Italy,108,411,0,83,3,20.19,0.73,False
+Canada,223,406,0,136,4,33.5,0.99,False
+Australia,189,341,0,125,8,36.66,2.35,False
+Germany,153,308,0,94,8,30.52,2.6,False
+Switzerland,109,299,0,80,2,26.76,0.67,False
+New Zealand,124,269,0,107,3,39.78,1.12,False
+Austria,101,234,0,73,3,31.2,1.28,False
+Poland,76,178,0,65,7,36.52,3.93,False
+Norway,77,169,0,66,0,39.05,0.0,False
+Netherlands,52,134,0,32,1,23.88,0.75,False
+Sweden,52,123,0,34,1,27.64,0.81,False
+Mexico,63,117,0,56,0,47.86,0.0,False
+South Africa,59,116,0,38,0,32.76,0.0,False
+Belgium,50,99,1,20,1,20.2,1.01,False
+Chile,19,97,0,34,1,35.05,1.03,False
+Ireland,67,94,0,45,3,47.87,3.19,False
+Yugoslavia,10,92,0,11,2,11.96,2.17,False
+Malaysia,21,90,0,26,0,28.89,0.0,False
+Brazil,44,87,0,31,1,35.63,1.15,False
+Czech Republic,31,84,0,12,2,14.29,2.38,False
+USSR,9,79,0,31,0,39.24,0.0,False
+Argentina,31,71,0,25,0,35.21,0.0,False
+Czechoslovakia,9,67,0,4,5,5.97,7.46,False
+Denmark,42,63,0,21,1,33.33,1.59,False
+Hungary,17,62,0,6,2,9.68,3.23,False
+Ukraine,25,61,0,30,1,49.18,1.64,False
+Taiwan,14,59,0,13,2,22.03,3.39,False
+Iran,18,55,0,27,0,49.09,0.0,False
+Singapore,22,50,0,19,0,38.0,0.0,False
+Bulgaria,13,48,0,16,3,33.33,6.25,False
+Kazakhstan,13,44,0,17,0,38.64,0.0,False
+Finland,23,43,0,20,0,46.51,0.0,False
+Indonesia,10,43,0,12,0,27.91,0.0,False
+Ecuador,29,39,0,23,0,58.97,0.0,False
+Colombia,5,39,0,11,0,28.21,0.0,False
+Greece,12,37,0,15,0,40.54,0.0,False
+Romania,20,30,0,10,0,33.33,0.0,False
+Slovakia,11,27,0,4,1,14.81,3.7,True
+Croatia,4,26,0,4,0,15.38,0.0,True
+Philippines,5,26,0,8,0,30.77,0.0,True
+Slovenia,7,25,0,11,1,44.0,4.0,True
+Pakistan,10,24,0,5,0,20.83,0.0,True
+Mongolia,11,24,0,10,0,41.67,0.0,True
+Serbia,5,24,0,9,0,37.5,0.0,True
+Turkey,10,23,0,19,0,82.61,0.0,True
+Georgia,10,23,0,11,0,47.83,0.0,True
+Thailand,5,22,0,3,0,13.64,0.0,True
+Lithuania,7,19,0,5,0,26.32,0.0,True
+Uzbekistan,3,17,0,12,0,70.59,0.0,True
+Latvia,9,17,0,8,0,47.06,0.0,True
+Peru,13,15,0,5,0,33.33,0.0,True
+UAE,3,15,0,8,0,53.33,0.0,True
+Iceland,11,14,0,9,0,64.29,0.0,True
+Estonia,4,12,0,3,0,25.0,0.0,True
+Portugal,8,11,0,4,0,36.36,0.0,True
+Guatemala,10,10,0,3,0,30.0,0.0,True
+Bangladesh,8,10,0,6,1,60.0,10.0,True
+Venezuela,3,9,0,2,0,22.22,0.0,True
+Lebanon,5,9,0,6,0,66.67,0.0,True
+Israel,7,8,0,5,0,62.5,0.0,True
+Malta,3,8,0,7,0,87.5,0.0,True
+Myanmar,2,8,0,2,0,25.0,0.0,True
+Montenegro,2,8,0,3,0,37.5,0.0,True
+North Macedonia,5,6,0,3,1,50.0,16.67,True
+Morocco,6,6,0,3,0,50.0,0.0,True
+Albania,1,6,0,6,0,100.0,0.0,True
+Andorra,3,6,0,1,0,16.67,0.0,True
+Belarus,3,6,0,4,0,66.67,0.0,True
+Dominican Republic,3,5,0,2,0,40.0,0.0,True
+Bosnia and Herzegovina,3,5,0,1,0,20.0,0.0,True
+Saudi Arabia,5,5,0,5,0,100.0,0.0,True
+Kosovo,3,5,0,5,0,100.0,0.0,True
+Oman,4,4,0,2,0,50.0,0.0,True
+Vietnam,1,4,0,3,0,75.0,0.0,True
+San Marino,2,4,0,1,0,25.0,0.0,True
+Mauritius,4,4,0,1,0,25.0,0.0,True
+Jordan,4,4,0,1,0,25.0,0.0,True
+Luxembourg,4,4,0,2,0,50.0,0.0,True
+Azerbaijan,4,4,0,2,0,50.0,0.0,True
+Bolivia,4,4,0,3,0,75.0,0.0,True
+Costa Rica,4,4,0,1,0,25.0,0.0,True
+Sri Lanka,2,3,0,2,0,66.67,0.0,True
+Kenya,3,3,0,0,0,0.0,0.0,True
+Cyprus,3,3,0,2,0,66.67,0.0,True
+Algeria,2,2,0,1,0,50.0,0.0,True
+Bahrain,1,2,0,0,0,0.0,0.0,True
+Tunisia,2,2,0,1,0,50.0,0.0,True
+Qatar,2,2,0,2,0,100.0,0.0,True
+Moldova,2,2,0,2,0,100.0,0.0,True
+Egypt,2,2,0,2,0,100.0,0.0,True
+Bhutan,2,2,0,1,0,50.0,0.0,True
+Kuwait,2,2,0,1,0,50.0,0.0,True
+Palestine,2,2,0,2,0,100.0,0.0,True
+Armenia,1,1,0,1,0,100.0,0.0,True
+Hong Kong,1,1,0,1,0,100.0,0.0,True
+Botswana,1,1,0,0,0,0.0,0.0,True
+Kyrgyzstan,1,1,0,0,0,0.0,0.0,True
+Panama,1,1,0,1,0,100.0,0.0,True
+Paraguay,1,1,0,1,0,100.0,0.0,True
+Tanzania,1,1,0,1,0,100.0,0.0,True
+Syria,1,1,0,1,0,100.0,0.0,True
+Uruguay,1,1,0,1,0,100.0,0.0,True

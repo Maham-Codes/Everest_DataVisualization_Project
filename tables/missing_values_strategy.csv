@@ -1,0 +1,27 @@
+column,missing_raw,missing_%,strategy
+expedition_id,0,0.0,"No missing values, nothing to do."
+member_id,0,0.0,"No missing values, nothing to do."
+peak_id,0,0.0,"No missing values, nothing to do."
+peak_name,0,0.0,"No missing values, nothing to do."
+year,0,0.0,"No missing values, nothing to do."
+season,0,0.0,"No missing values, nothing to do."
+sex,0,0.0,"No missing values, nothing to do."
+age,816,3.74,Keep NaN. Exclude from age charts only and state the count excluded.
+citizenship,0,0.0,"No missing values, nothing to do."
+expedition_role,3,0.01,Keep original NaN (3 rows); role_group = 'Unknown' (2.5).
+hired,0,0.0,"No missing values, nothing to do."
+highpoint_metres,5395,24.73,Keep NaN. Not invented; exclude from height charts only.
+success,0,0.0,"No missing values, nothing to do."
+solo,0,0.0,"No missing values, nothing to do."
+oxygen_used,0,0.0,"No missing values, nothing to do."
+died,0,0.0,"No missing values, nothing to do."
+death_cause,21507,98.6,Keep NaN = did not die (verified 1:1 with died == False). Rows NOT dropped.
+death_height_metres,21510,98.61,"Keep NaN = did not die, or height unknown (3 deaths). NOT filled."
+injured,0,0.0,"No missing values, nothing to do."
+injury_type,21328,97.78,Keep NaN = not injured (verified 1:1 with injured == False). Rows NOT dropped.
+injury_height_metres,21511,98.62,"Keep NaN = not injured, or height unknown (183 injuries). NOT filled."
+basecamp_date,1191,5.46,Keep NaT. Dates are never invented.
+highpoint_date,359,1.65,Keep NaT. Dates are never invented.
+termination_date,3994,18.31,Keep NaT (+208 set to NaT in 2.2 because of impossible order).
+termination_reason,0,0.0,"No missing values, nothing to do."
+trekking_agency,3033,13.9,Fill with label 'None recorded' (no agency on record; mostly pre-1990).

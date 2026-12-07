@@ -1,0 +1,5 @@
+table,unit (one row = …),rows,columns,file_size_KB,rows_vs_input_%
+data/processed/everest_clean.csv (input),person on an expedition,21813,28,4431.9,100.0
+aggregated/everest_by_year.csv,year,73,9,2.6,0.335
+aggregated/everest_by_decade.csv,decade,10,10,0.5,0.046
+aggregated/everest_by_country.csv,country,112,9,4.2,0.513

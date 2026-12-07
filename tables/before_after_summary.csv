@@ -1,0 +1,14 @@
+Metric,Before (raw),After (clean)
+Rows,"21,813","21,813"
+Columns,26,28
+Exact duplicate rows,0,0
+Missing cells (total),"100,647","97,822"
+Date columns type,text (object),datetime64
+Impossible date orders (termination < highpoint),208,0
+Distinct citizenship values,168,112
+Dual-citizenship strings (contain '/'),99,0
+Distinct role labels → role groups (incl. Unknown),299,8
+"Constant columns (peak_id, peak_name)",2,0
+Missing trekking_agency,3033,0
+Rows with age (usable for age charts),"20,997","20,997"
+Age outliers removed,0,0

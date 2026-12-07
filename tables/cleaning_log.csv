@@ -1,0 +1,16 @@
+step,column,action,rows_affected,justification
+2.1,all text columns,Strip leading/trailing whitespace,0,Prevents the same category being counted twice because of invisible spaces.
+2.2,"basecamp_date, highpoint_date, termination_date",Convert text to datetime64,21813,"Dates must be real dates to sort, compute durations and plot timelines. 0 values failed to parse."
+2.2,termination_date,Set to NaT where termination < highpoint; flag in date_order_issue,208,"Impossible date order (13 expeditions). Highpoint dates are plausible, termination dates are not; the wrong value is removed, never guessed."
+2.3,trekking_agency,Fill NaN with 'None recorded',3033,Blank = no agency on record (≈100% before 1980). An explicit label keeps these rows visible in agency charts without inventing an agency.
+2.3,"death_cause, death_height_metres, injury_type, injury_height_metres","Kept as NaN (no rows dropped, no heights filled)",0,Blank means the event did not happen; verified 1:1 against died/injured.
+2.3,age,Kept as NaN,816,Imputing would invent ages and bias early decades; these rows are excluded only from age charts.
+2.3,highpoint_metres,Kept as NaN,5395,Imputing would invent heights; excluded only from height charts.
+2.3,"basecamp_date, highpoint_date, termination_date",Kept as NaT,0,Dates are never invented.
+2.4,citizenship,dual → first listed: 53 distinct values,90,Standardize to one country per person; see tables/citizenship_changes.csv for every change.
+2.4,citizenship,dual → first listed + renamed: 3 distinct values,9,Standardize to one country per person; see tables/citizenship_changes.csv for every change.
+2.4,citizenship,renamed: 5 distinct values,896,Standardize to one country per person; see tables/citizenship_changes.csv for every change.
+2.4,dual_citizenship,New boolean column (True if raw value contained '/'),99,Keeps the fact of dual citizenship after reducing citizenship to one country.
+2.5,role_group,New column: 299 role labels grouped into 7 groups + Unknown,21813,Makes roles chartable; ordered keyword rules also absorb typos. Mapping saved to tables/role_group_mapping.csv.
+2.6,"peak_id, peak_name",Dropped,21813,Constant (EVER / Everest) for every row because the data is already filtered to Everest.
+2.7,age,"IQR check: 177 outliers (> 64); all KEPT, flagged in age_iqr_outlier",177,Values are rare but plausible and match documented record holders; removing them would bias age analysis.
