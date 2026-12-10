@@ -1,0 +1,12 @@
+season,member_type,oxygen_label,member_records,expeditions,successful,deaths,injuries,success_pct,death_pct,injury_pct,small_group,group,display_rate
+Autumn,Hired,No recorded use,16,5,0,0,0,0.0,0.0,0.0,True,Hired | No recorded use,
+Autumn,Hired,Recorded use,5,1,5,0,0,100.0,0.0,0.0,True,Hired | Recorded use,
+Autumn,Nonhired,No recorded use,35,12,0,0,1,0.0,0.0,2.857142857142857,False,Nonhired | No recorded use,0.0
+Autumn,Nonhired,Recorded use,2,2,1,0,0,50.0,0.0,0.0,True,Nonhired | Recorded use,
+Spring,Hired,No recorded use,612,156,16,35,10,2.6143790849673203,5.718954248366013,1.6339869281045751,False,Hired | No recorded use,2.6143790849673203
+Spring,Hired,Recorded use,3190,595,2896,5,2,90.78369905956113,0.15673981191222572,0.06269592476489028,False,Hired | Recorded use,90.78369905956113
+Spring,Nonhired,No recorded use,1830,517,39,15,30,2.1311475409836067,0.819672131147541,1.639344262295082,False,Nonhired | No recorded use,2.1311475409836067
+Spring,Nonhired,Recorded use,3087,630,2540,28,75,82.2805312601231,0.9070294784580499,2.4295432458697763,False,Nonhired | Recorded use,82.2805312601231
+Winter,Hired,No recorded use,13,2,0,0,0,0.0,0.0,0.0,True,Hired | No recorded use,
+Winter,Hired,Recorded use,5,1,0,0,2,0.0,0.0,40.0,True,Hired | Recorded use,
+Winter,Nonhired,No recorded use,4,2,0,0,0,0.0,0.0,0.0,True,Nonhired | No recorded use,

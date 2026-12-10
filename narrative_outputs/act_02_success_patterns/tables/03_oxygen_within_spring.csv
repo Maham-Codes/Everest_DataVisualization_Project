@@ -1,0 +1,5 @@
+season,member_type,oxygen_label,member_records,expeditions,successful,deaths,injuries,success_pct,death_pct,injury_pct,small_group,group,display_rate,comparison
+Spring,Hired,No recorded use,612,156,16,35,10,2.6143790849673203,5.718954248366013,1.6339869281045751,False,Hired | No recorded use,2.6143790849673203,Hired / No recorded use
+Spring,Hired,Recorded use,3190,595,2896,5,2,90.78369905956112,0.1567398119122257,0.0626959247648902,False,Hired | Recorded use,90.78369905956112,Hired / Recorded use
+Spring,Nonhired,No recorded use,1830,517,39,15,30,2.1311475409836067,0.819672131147541,1.639344262295082,False,Nonhired | No recorded use,2.1311475409836067,Nonhired / No recorded use
+Spring,Nonhired,Recorded use,3087,630,2540,28,75,82.2805312601231,0.90702947845805,2.4295432458697763,False,Nonhired | Recorded use,82.2805312601231,Nonhired / Recorded use

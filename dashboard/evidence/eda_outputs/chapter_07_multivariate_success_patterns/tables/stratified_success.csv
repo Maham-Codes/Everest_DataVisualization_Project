@@ -1,0 +1,89 @@
+decade,season,member_type,oxygen_label,member_records,expeditions,successful,deaths,injuries,success_pct,death_pct,injury_pct,small_group
+1920,Spring,Hired,No recorded use,14,3,0,10,0,0.0,71.42857142857143,0.0,True
+1920,Spring,Hired,Recorded use,1,1,0,0,0,0.0,0.0,0.0,True
+1920,Spring,Nonhired,No recorded use,28,3,0,1,0,0.0,3.5714285714285716,0.0,True
+1920,Spring,Nonhired,Recorded use,5,2,0,2,0,0.0,40.0,0.0,True
+1930,Spring,Hired,No recorded use,67,4,0,0,0,0.0,0.0,0.0,False
+1930,Spring,Nonhired,No recorded use,34,4,0,1,0,0.0,2.9411764705882355,0.0,False
+1930,Spring,Nonhired,Recorded use,2,1,0,0,0,0.0,0.0,0.0,True
+1930,Summer,Hired,No recorded use,11,1,0,0,0,0.0,0.0,0.0,True
+1930,Summer,Nonhired,No recorded use,7,1,0,0,0,0.0,0.0,0.0,True
+1940,Spring,Hired,No recorded use,2,1,0,0,0,0.0,0.0,0.0,True
+1940,Spring,Nonhired,No recorded use,1,1,0,0,0,0.0,0.0,0.0,True
+1950,Autumn,Hired,No recorded use,16,2,0,1,2,0.0,6.25,12.5,True
+1950,Autumn,Hired,Recorded use,1,1,0,0,0,0.0,0.0,0.0,True
+1950,Autumn,Nonhired,No recorded use,25,5,0,0,0,0.0,0.0,0.0,True
+1950,Autumn,Nonhired,Recorded use,3,1,0,0,0,0.0,0.0,0.0,True
+1950,Spring,Hired,No recorded use,19,4,0,0,0,0.0,0.0,0.0,True
+1950,Spring,Hired,Recorded use,9,3,1,0,0,11.11111111111111,0.0,0.0,True
+1950,Spring,Nonhired,No recorded use,18,4,0,0,0,0.0,0.0,0.0,True
+1950,Spring,Nonhired,Recorded use,18,3,5,0,0,27.77777777777778,0.0,0.0,True
+1960,Autumn,Hired,No recorded use,1,1,0,1,0,0.0,100.0,0.0,True
+1960,Autumn,Nonhired,No recorded use,25,3,0,0,0,0.0,0.0,0.0,True
+1960,Autumn,Nonhired,Recorded use,4,1,0,0,0,0.0,0.0,0.0,True
+1960,Spring,Hired,No recorded use,4,3,0,1,0,0.0,25.0,0.0,True
+1960,Spring,Hired,Recorded use,20,3,2,0,0,10.0,0.0,0.0,True
+1960,Spring,Nonhired,No recorded use,73,11,0,3,4,0.0,4.109589041095891,5.47945205479452,False
+1960,Spring,Nonhired,Recorded use,43,6,16,1,0,37.2093023255814,2.3255813953488373,0.0,False
+1970,Autumn,Hired,No recorded use,18,8,2,10,0,11.11111111111111,55.55555555555556,0.0,True
+1970,Autumn,Hired,Recorded use,12,6,8,0,1,66.66666666666667,0.0,8.333333333333334,True
+1970,Autumn,Nonhired,No recorded use,176,13,1,2,3,0.5681818181818182,1.1363636363636365,1.7045454545454546,False
+1970,Autumn,Nonhired,Recorded use,40,9,28,3,1,70.0,7.5,2.5,False
+1970,Spring,Hired,No recorded use,12,6,0,8,0,0.0,66.66666666666667,0.0,True
+1970,Spring,Hired,Recorded use,9,6,7,1,0,77.77777777777777,11.11111111111111,0.0,True
+1970,Spring,Nonhired,No recorded use,282,14,2,4,1,0.7092198581560284,1.4184397163120568,0.3546099290780142,False
+1970,Spring,Nonhired,Recorded use,72,12,30,1,4,41.666666666666664,1.3888888888888888,5.555555555555555,False
+1970,Winter,Hired,No recorded use,1,1,0,0,0,0.0,0.0,0.0,True
+1970,Winter,Nonhired,No recorded use,17,1,0,0,1,0.0,0.0,5.882352941176471,True
+1970,Winter,Nonhired,Recorded use,3,1,2,0,0,66.66666666666667,0.0,0.0,True
+1980,Autumn,Hired,No recorded use,41,22,5,11,0,12.195121951219512,26.829268292682926,0.0,False
+1980,Autumn,Hired,Recorded use,29,13,17,3,0,58.62068965517241,10.344827586206897,0.0,True
+1980,Autumn,Nonhired,No recorded use,738,63,15,14,15,2.032520325203252,1.897018970189702,2.032520325203252,False
+1980,Autumn,Nonhired,Recorded use,155,39,40,7,12,25.806451612903224,4.516129032258065,7.741935483870968,False
+1980,Spring,Hired,No recorded use,21,12,3,2,4,14.285714285714286,9.523809523809524,19.047619047619047,True
+1980,Spring,Hired,Recorded use,26,10,15,1,1,57.69230769230769,3.8461538461538463,3.8461538461538463,True
+1980,Spring,Nonhired,No recorded use,535,45,4,10,17,0.7476635514018691,1.8691588785046729,3.177570093457944,False
+1980,Spring,Nonhired,Recorded use,169,31,65,5,5,38.46153846153846,2.9585798816568047,2.9585798816568047,False
+1980,Summer,Hired,Recorded use,5,2,3,0,0,60.0,0.0,0.0,True
+1980,Summer,Nonhired,No recorded use,92,13,3,1,0,3.260869565217391,1.0869565217391304,0.0,False
+1980,Summer,Nonhired,Recorded use,18,4,3,0,1,16.666666666666668,0.0,5.555555555555555,True
+1980,Winter,Hired,No recorded use,18,13,1,2,0,5.555555555555555,11.11111111111111,0.0,True
+1980,Winter,Hired,Recorded use,5,4,1,1,1,20.0,20.0,20.0,True
+1980,Winter,Nonhired,No recorded use,188,19,0,1,8,0.0,0.5319148936170213,4.25531914893617,False
+1980,Winter,Nonhired,Recorded use,27,12,5,2,1,18.51851851851852,7.407407407407407,3.7037037037037037,True
+1990,Autumn,Hired,No recorded use,56,27,0,6,0,0.0,10.714285714285714,0.0,False
+1990,Autumn,Hired,Recorded use,79,35,46,3,1,58.22784810126582,3.7974683544303796,1.2658227848101267,False
+1990,Autumn,Nonhired,No recorded use,688,96,8,4,22,1.1627906976744187,0.5813953488372093,3.197674418604651,False
+1990,Autumn,Nonhired,Recorded use,194,52,81,3,16,41.75257731958763,1.5463917525773196,8.24742268041237,False
+1990,Spring,Hired,No recorded use,56,32,12,6,3,21.428571428571427,10.714285714285714,5.357142857142857,False
+1990,Spring,Hired,Recorded use,317,103,253,3,2,79.81072555205047,0.9463722397476341,0.6309148264984227,False
+1990,Spring,Nonhired,No recorded use,1269,196,42,9,35,3.309692671394799,0.7092198581560284,2.7580772261623325,False
+1990,Spring,Nonhired,Recorded use,719,169,431,27,33,59.944367176634216,3.755215577190542,4.589707927677329,False
+1990,Summer,Hired,No recorded use,9,4,0,0,0,0.0,0.0,0.0,True
+1990,Summer,Nonhired,No recorded use,43,8,0,0,1,0.0,0.0,2.3255813953488373,False
+1990,Summer,Nonhired,Recorded use,2,1,0,0,2,0.0,0.0,100.0,True
+1990,Winter,Hired,No recorded use,4,2,0,1,1,0.0,25.0,25.0,True
+1990,Winter,Hired,Recorded use,3,2,0,0,0,0.0,0.0,0.0,True
+1990,Winter,Nonhired,No recorded use,49,7,0,0,1,0.0,0.0,2.0408163265306123,False
+1990,Winter,Nonhired,Recorded use,16,4,6,0,0,37.5,0.0,0.0,True
+2000,Autumn,Hired,No recorded use,19,7,0,0,3,0.0,0.0,15.789473684210526,True
+2000,Autumn,Hired,Recorded use,31,11,14,0,0,45.16129032258065,0.0,0.0,False
+2000,Autumn,Nonhired,No recorded use,156,24,0,1,3,0.0,0.6410256410256411,1.9230769230769231,False
+2000,Autumn,Nonhired,Recorded use,43,16,16,1,4,37.2093023255814,2.3255813953488373,9.30232558139535,False
+2000,Spring,Hired,No recorded use,130,77,12,9,2,9.23076923076923,6.923076923076923,1.5384615384615385,False
+2000,Spring,Hired,Recorded use,1821,454,1591,0,9,87.36957715540912,0.0,0.4942339373970346,False
+2000,Spring,Nonhired,No recorded use,1703,481,42,11,74,2.4662360540223136,0.6459189665296535,4.345273047563124,False
+2000,Spring,Nonhired,Recorded use,2436,580,1701,29,71,69.82758620689656,1.1904761904761905,2.9146141215106733,False
+2000,Summer,Hired,No recorded use,2,1,0,0,0,0.0,0.0,0.0,True
+2000,Summer,Nonhired,No recorded use,9,2,0,0,0,0.0,0.0,0.0,True
+2010,Autumn,Hired,No recorded use,16,5,0,0,0,0.0,0.0,0.0,True
+2010,Autumn,Hired,Recorded use,5,1,5,0,0,100.0,0.0,0.0,True
+2010,Autumn,Nonhired,No recorded use,35,12,0,0,1,0.0,0.0,2.857142857142857,False
+2010,Autumn,Nonhired,Recorded use,2,2,1,0,0,50.0,0.0,0.0,True
+2010,Spring,Hired,No recorded use,612,156,16,35,10,2.6143790849673203,5.718954248366013,1.6339869281045751,False
+2010,Spring,Hired,Recorded use,3190,595,2896,5,2,90.78369905956113,0.15673981191222572,0.06269592476489028,False
+2010,Spring,Nonhired,No recorded use,1830,517,39,15,30,2.1311475409836067,0.819672131147541,1.639344262295082,False
+2010,Spring,Nonhired,Recorded use,3087,630,2540,28,75,82.2805312601231,0.9070294784580499,2.4295432458697763,False
+2010,Winter,Hired,No recorded use,13,2,0,0,0,0.0,0.0,0.0,True
+2010,Winter,Hired,Recorded use,5,1,0,0,2,0.0,0.0,40.0,True
+2010,Winter,Nonhired,No recorded use,4,2,0,0,0,0.0,0.0,0.0,True

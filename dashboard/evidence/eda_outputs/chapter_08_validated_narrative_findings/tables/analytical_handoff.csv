@@ -1,0 +1,6 @@
+EDA observation,Analytical gap,Transformation,Method
+Oxygen and success,"Different roles, eras and seasons are mixed",Restrict to nonhired climbers; stratify by era; compare within expeditions,Risk difference and expedition bootstrap
+Recorded sex and success,Crude rates mix different populations,"Compare crude, restricted and complete-case populations",Clustered logistic regression
+Season and success,Rates alone do not quantify uncertainty,Restrict era and role,Effect sizes and Holm-adjusted tests
+Historical transformation,Decades are arbitrary,Weight annual rates by record count,Segmented regression and anomaly detection
+Fatality proportions,Sparse events and selective recording,Apply support thresholds within comparable groups,Risk differences or withhold estimates

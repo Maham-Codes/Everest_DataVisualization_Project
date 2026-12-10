@@ -1,0 +1,16 @@
+act,chart,title,note
+act_01_historical_evolution,01_participation_and_success,Participation and recorded success rose together,1940s success rate omitted (n=3). Member records are not unique people.
+act_02_success_patterns,02_seasonal_success,Spring has the highest recorded summit success,All recorded member roles included; season is not a causal explanation. Rates omitted for n < 30.
+act_02_success_patterns,03_oxygen_within_spring,"Recorded oxygen use is associated with success within spring, 2010s",Oxygen may be recorded during ascent; selection and other confounding remain. Rates omitted for n < 30.
+act_03_human_cost,04_death_counts_and_rates,More recorded deaths need not mean a higher recorded death rate,1980s to 2010s comparison. Rates are not unbiased estimates of climbing risk.
+act_03_human_cost,05_disrupted_years,Recorded summit success fell sharply in 2014 and 2015,"The dataset measures outcomes, not the causes of historical disruptions. Rates omitted for n < 30."
+act_03_human_cost,06_member_success,Recorded success differs by employment status,Hired records are selectively documented; comparisons are descriptive. Rates omitted for n < 30.
+act_03_human_cost,07_member_deaths,Recorded death proportions differ by employment status,Selective documentation prevents unbiased occupational risk comparisons. Rates omitted for n < 30.
+supporting_demographics,08_citizenship,Recorded participation is concentrated in a few citizenship groups,First-listed citizenship convention inherited from Notebook 01; counts include hired personnel.
+act_04_mathematical_evidence,09_subset_flow,How we constructed a comparable population,Excluded records remain in the original dataset.
+act_04_mathematical_evidence,10_oxygen,Oxygen association across comparable periods,Expedition bootstrap intervals; retrospective association.
+act_04_mathematical_evidence,11_season_and_oxygen,Exploratory associations with summit success,Clustered inference and Holm correction in Notebook 04.
+act_04_mathematical_evidence,12_sex_stages,How selection and adjustment change the recorded sex comparison,An interval crossing one does not establish equality.
+act_04_mathematical_evidence,13_adjusted_models,Adjusted associations and sensitivity analysis,Model B includes retrospective oxygen use; no causal interpretation.
+act_04_mathematical_evidence,14_within_expedition,Oxygen association within mixed-use expeditions,Overlap-weighted differences; residual confounding remains.
+act_04_mathematical_evidence,15_anomalies,Historical anomalies identified by a mathematical rule,Flags are exploratory; historical causes require external evidence.

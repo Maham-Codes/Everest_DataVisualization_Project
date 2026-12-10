@@ -1,0 +1,12 @@
+pandas
+numpy
+matplotlib
+plotly
+scipy
+statsmodels
+scikit-learn
+basemap
+streamlit
+jupyter
+ipykernel
+nbformat

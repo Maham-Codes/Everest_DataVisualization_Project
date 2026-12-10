@@ -1,0 +1,709 @@
+year,season,role_group,member_type,records,summits,deaths,injuries
+1921,Spring,Climber,Nonhired,5,0,1,0
+1921,Spring,Hired high-altitude staff,Hired,4,0,1,0
+1921,Spring,Leadership,Nonhired,1,0,0,0
+1921,Spring,Medical & science,Nonhired,3,0,0,0
+1922,Spring,Base camp & support,Hired,1,0,0,0
+1922,Spring,Climber,Nonhired,10,0,0,0
+1922,Spring,Hired high-altitude staff,Hired,8,0,7,0
+1922,Spring,Leadership,Nonhired,1,0,0,0
+1922,Spring,Media,Nonhired,1,0,0,0
+1922,Spring,Medical & science,Nonhired,1,0,0,0
+1924,Spring,Base camp & support,Hired,1,0,1,0
+1924,Spring,Base camp & support,Nonhired,1,0,0,0
+1924,Spring,Climber,Nonhired,7,0,2,0
+1924,Spring,Hired high-altitude staff,Hired,1,0,1,0
+1924,Spring,Leadership,Nonhired,1,0,0,0
+1924,Spring,Media,Nonhired,1,0,0,0
+1924,Spring,Medical & science,Nonhired,1,0,0,0
+1933,Spring,Base camp & support,Nonhired,3,0,0,0
+1933,Spring,Climber,Nonhired,10,0,0,0
+1933,Spring,Hired high-altitude staff,Hired,27,0,0,0
+1933,Spring,Leadership,Nonhired,1,0,0,0
+1933,Spring,Medical & science,Nonhired,2,0,0,0
+1934,Spring,Hired high-altitude staff,Hired,3,0,0,0
+1934,Spring,Leadership,Nonhired,1,0,1,0
+1935,Summer,Climber,Nonhired,4,0,0,0
+1935,Summer,Hired high-altitude staff,Hired,11,0,0,0
+1935,Summer,Leadership,Nonhired,1,0,0,0
+1935,Summer,Medical & science,Nonhired,2,0,0,0
+1936,Spring,Base camp & support,Nonhired,2,0,0,0
+1936,Spring,Climber,Nonhired,8,0,0,0
+1936,Spring,Hired high-altitude staff,Hired,21,0,0,0
+1936,Spring,Leadership,Nonhired,1,0,0,0
+1936,Spring,Medical & science,Nonhired,1,0,0,0
+1938,Spring,Climber,Nonhired,5,0,0,0
+1938,Spring,Hired high-altitude staff,Hired,16,0,0,0
+1938,Spring,Leadership,Nonhired,1,0,0,0
+1938,Spring,Medical & science,Nonhired,1,0,0,0
+1947,Spring,Hired high-altitude staff,Hired,2,0,0,0
+1947,Spring,Leadership,Nonhired,1,0,0,0
+1950,Autumn,Climber,Nonhired,4,0,0,0
+1950,Autumn,Leadership,Nonhired,1,0,0,0
+1951,Autumn,Climber,Nonhired,5,0,0,0
+1951,Autumn,Hired high-altitude staff,Hired,3,0,0,0
+1951,Autumn,Leadership,Nonhired,1,0,0,0
+1951,Spring,Hired high-altitude staff,Hired,4,0,0,0
+1951,Spring,Leadership,Nonhired,1,0,0,0
+1952,Autumn,Climber,Nonhired,11,0,0,0
+1952,Autumn,Hired high-altitude staff,Hired,14,0,1,2
+1952,Autumn,Leadership,Nonhired,2,0,0,0
+1952,Spring,Climber,Nonhired,9,0,0,0
+1952,Spring,Hired high-altitude staff,Hired,8,0,0,0
+1952,Spring,Leadership,Nonhired,1,0,0,0
+1952,Spring,Medical & science,Nonhired,1,0,0,0
+1953,Spring,Climber,Nonhired,10,1,0,0
+1953,Spring,Hired high-altitude staff,Hired,10,1,0,0
+1953,Spring,Leadership,Nonhired,1,0,0,0
+1953,Spring,Media,Nonhired,1,0,0,0
+1953,Spring,Medical & science,Nonhired,1,0,0,0
+1956,Spring,Climber,Nonhired,7,4,0,0
+1956,Spring,Hired high-altitude staff,Hired,6,0,0,0
+1956,Spring,Leadership,Nonhired,3,0,0,0
+1956,Spring,Medical & science,Nonhired,1,0,0,0
+1958,Autumn,Climber,Nonhired,2,0,0,0
+1958,Autumn,Leadership,Nonhired,2,0,0,0
+1960,Spring,Base camp & support,Hired,1,0,0,0
+1960,Spring,Base camp & support,Nonhired,5,0,0,0
+1960,Spring,Climber,Nonhired,32,3,0,0
+1960,Spring,Leadership,Nonhired,3,0,0,0
+1960,Spring,Media,Nonhired,1,0,0,0
+1960,Spring,Medical & science,Nonhired,4,0,1,0
+1962,Spring,Climber,Nonhired,12,0,0,1
+1962,Spring,Hired high-altitude staff,Hired,8,0,1,0
+1962,Spring,Leadership,Nonhired,3,0,0,0
+1962,Spring,Media,Nonhired,1,0,0,0
+1962,Spring,Medical & science,Nonhired,2,0,0,0
+1963,Spring,Climber,Nonhired,15,5,1,1
+1963,Spring,Hired high-altitude staff,Hired,8,1,0,0
+1963,Spring,Leadership,Nonhired,2,0,0,0
+1963,Spring,Media,Nonhired,1,0,0,1
+1963,Spring,Medical & science,Nonhired,2,0,0,0
+1964,Spring,Climber,Nonhired,1,0,1,0
+1964,Spring,Leadership,Nonhired,1,0,0,0
+1965,Spring,Base camp & support,Nonhired,2,0,0,0
+1965,Spring,Climber,Nonhired,13,8,0,0
+1965,Spring,Hired high-altitude staff,Hired,7,1,0,0
+1965,Spring,Leadership,Nonhired,2,0,0,0
+1965,Spring,Medical & science,Nonhired,3,0,0,0
+1966,Spring,Climber,Nonhired,2,0,1,0
+1966,Spring,Leadership,Nonhired,1,0,0,0
+1967,Autumn,Leadership,Nonhired,1,0,0,0
+1967,Spring,Leadership,Nonhired,1,0,0,0
+1969,Autumn,Base camp & support,Nonhired,2,0,0,0
+1969,Autumn,Climber,Nonhired,12,0,0,0
+1969,Autumn,Hired high-altitude staff,Hired,1,0,1,0
+1969,Autumn,Leadership,Nonhired,3,0,0,0
+1969,Autumn,Media,Nonhired,7,0,0,0
+1969,Autumn,Medical & science,Nonhired,2,0,0,0
+1969,Autumn,Other,Nonhired,2,0,0,0
+1969,Spring,Climber,Nonhired,5,0,0,1
+1969,Spring,Leadership,Nonhired,1,0,0,0
+1969,Spring,Media,Nonhired,1,0,0,0
+1970,Spring,Base camp & support,Nonhired,11,0,0,0
+1970,Spring,Climber,Nonhired,21,3,1,0
+1970,Spring,Hired high-altitude staff,Hired,10,1,7,0
+1970,Spring,Leadership,Nonhired,6,0,0,0
+1970,Spring,Media,Nonhired,22,0,0,0
+1970,Spring,Medical & science,Nonhired,12,0,0,0
+1970,Spring,Other,Nonhired,1,0,0,0
+1971,Autumn,Climber,Nonhired,17,0,0,1
+1971,Autumn,Leadership,Nonhired,2,0,0,1
+1971,Autumn,Medical & science,Nonhired,1,0,0,0
+1971,Spring,Climber,Nonhired,17,0,1,0
+1971,Spring,Hired high-altitude staff,Hired,2,0,0,0
+1971,Spring,Leadership,Nonhired,2,0,0,0
+1971,Spring,Media,Nonhired,9,0,0,0
+1971,Spring,Medical & science,Nonhired,3,0,0,0
+1972,Autumn,Base camp & support,Nonhired,1,0,1,0
+1972,Autumn,Climber,Nonhired,7,0,0,0
+1972,Autumn,Hired high-altitude staff,Hired,4,0,0,0
+1972,Autumn,Leadership,Nonhired,2,0,0,0
+1972,Autumn,Media,Nonhired,1,0,0,0
+1972,Autumn,Medical & science,Nonhired,1,0,0,0
+1972,Spring,Climber,Nonhired,15,0,0,1
+1972,Spring,Leadership,Nonhired,3,0,0,0
+1972,Spring,Media,Nonhired,1,0,0,0
+1972,Spring,Medical & science,Nonhired,4,0,0,0
+1973,Autumn,Base camp & support,Nonhired,2,0,0,0
+1973,Autumn,Climber,Nonhired,36,2,0,1
+1973,Autumn,Hired high-altitude staff,Hired,1,0,1,0
+1973,Autumn,Leadership,Nonhired,5,0,0,0
+1973,Autumn,Media,Nonhired,5,0,0,0
+1973,Autumn,Medical & science,Nonhired,1,0,0,0
+1973,Spring,Base camp & support,Nonhired,8,2,0,0
+1973,Spring,Climber,Nonhired,49,3,0,0
+1973,Spring,Hired high-altitude staff,Hired,3,3,0,0
+1973,Spring,Leadership,Nonhired,3,0,0,0
+1973,Spring,Media,Nonhired,2,0,0,0
+1973,Spring,Medical & science,Nonhired,3,0,0,0
+1974,Autumn,Climber,Nonhired,7,0,0,0
+1974,Autumn,Hired high-altitude staff,Hired,7,0,5,0
+1974,Autumn,Leadership,Nonhired,2,0,1,0
+1974,Autumn,Medical & science,Nonhired,1,0,0,0
+1974,Spring,Base camp & support,Nonhired,1,0,0,0
+1974,Spring,Climber,Nonhired,12,0,0,1
+1974,Spring,Hired high-altitude staff,Hired,1,0,0,0
+1974,Spring,Leadership,Nonhired,2,0,0,0
+1974,Spring,Media,Nonhired,2,0,0,0
+1975,Autumn,Base camp & support,Nonhired,2,0,0,0
+1975,Autumn,Climber,Nonhired,16,3,1,0
+1975,Autumn,Hired high-altitude staff,Hired,2,1,1,0
+1975,Autumn,Leadership,Nonhired,3,0,0,0
+1975,Autumn,Media,Nonhired,1,0,0,0
+1975,Autumn,Medical & science,Nonhired,2,0,0,0
+1975,Spring,Base camp & support,Nonhired,2,0,0,0
+1975,Spring,Climber,Nonhired,41,9,1,1
+1975,Spring,Hired high-altitude staff,Hired,1,1,0,0
+1975,Spring,Leadership,Nonhired,4,1,0,0
+1975,Spring,Media,Nonhired,6,0,0,0
+1975,Spring,Medical & science,Nonhired,1,0,0,0
+1976,Autumn,Base camp & support,Nonhired,1,0,0,0
+1976,Autumn,Climber,Nonhired,16,2,0,0
+1976,Autumn,Hired high-altitude staff,Hired,1,0,0,0
+1976,Autumn,Leadership,Nonhired,1,0,0,0
+1976,Autumn,Media,Nonhired,1,0,0,0
+1976,Spring,Climber,Nonhired,32,2,1,2
+1976,Spring,Hired high-altitude staff,Hired,1,0,0,0
+1976,Spring,Leadership,Nonhired,1,0,0,0
+1976,Spring,Medical & science,Nonhired,1,0,0,0
+1977,Autumn,Climber,Nonhired,16,1,0,0
+1977,Autumn,Hired high-altitude staff,Hired,3,1,0,0
+1977,Autumn,Leadership,Nonhired,3,0,0,0
+1977,Spring,Climber,Nonhired,6,0,0,0
+1977,Spring,Leadership,Nonhired,2,0,0,0
+1978,Autumn,Climber,Nonhired,22,9,0,0
+1978,Autumn,Hired high-altitude staff,Hired,4,3,0,0
+1978,Autumn,Leadership,Nonhired,5,3,0,0
+1978,Autumn,Media,Nonhired,7,0,0,0
+1978,Autumn,Medical & science,Nonhired,5,1,0,0
+1978,Spring,Climber,Nonhired,10,6,0,0
+1978,Spring,Hired high-altitude staff,Hired,2,1,1,0
+1978,Spring,Leadership,Nonhired,3,1,0,0
+1978,Spring,Media,Nonhired,3,0,1,0
+1978,Spring,Medical & science,Nonhired,2,1,0,0
+1979,Autumn,Climber,Nonhired,20,7,2,0
+1979,Autumn,Hired high-altitude staff,Hired,8,5,3,1
+1979,Autumn,Leadership,Nonhired,4,1,0,1
+1979,Spring,Climber,Nonhired,29,4,0,0
+1979,Spring,Hired high-altitude staff,Hired,1,1,1,0
+1979,Spring,Leadership,Nonhired,1,0,0,0
+1979,Spring,Medical & science,Nonhired,1,0,0,0
+1979,Winter,Climber,Nonhired,19,2,0,1
+1979,Winter,Hired high-altitude staff,Hired,1,0,0,0
+1979,Winter,Leadership,Nonhired,1,0,0,0
+1980,Autumn,Climber,Nonhired,46,0,0,0
+1980,Autumn,Hired high-altitude staff,Hired,3,0,1,0
+1980,Autumn,Leadership,Nonhired,3,0,1,0
+1980,Autumn,Medical & science,Nonhired,3,0,0,0
+1980,Spring,Climber,Nonhired,43,5,1,0
+1980,Spring,Hired high-altitude staff,Hired,3,1,0,0
+1980,Spring,Leadership,Nonhired,9,1,0,0
+1980,Spring,Media,Nonhired,1,0,0,0
+1980,Spring,Medical & science,Nonhired,4,0,0,0
+1980,Summer,Climber,Nonhired,1,0,0,0
+1980,Summer,Leadership,Nonhired,1,1,0,0
+1980,Winter,Climber,Nonhired,10,0,1,1
+1980,Winter,Leadership,Nonhired,3,0,0,0
+1980,Winter,Media,Nonhired,9,0,0,0
+1980,Winter,Medical & science,Nonhired,6,0,0,0
+1981,Autumn,Base camp & support,Hired,2,0,0,0
+1981,Autumn,Base camp & support,Nonhired,1,0,0,0
+1981,Autumn,Climber,Nonhired,21,1,0,1
+1981,Autumn,Hired high-altitude staff,Hired,6,2,0,0
+1981,Autumn,Leadership,Nonhired,7,0,0,0
+1981,Autumn,Medical & science,Nonhired,13,2,0,0
+1981,Spring,Climber,Nonhired,24,0,0,0
+1981,Spring,Hired high-altitude staff,Hired,2,0,0,0
+1981,Spring,Leadership,Nonhired,4,0,0,0
+1981,Spring,Medical & science,Nonhired,2,0,0,0
+1981,Spring,Unknown,Nonhired,1,0,0,0
+1982,Autumn,Base camp & support,Nonhired,3,0,0,0
+1982,Autumn,Climber,Nonhired,42,2,1,1
+1982,Autumn,Hired high-altitude staff,Hired,11,4,5,0
+1982,Autumn,Hired high-altitude staff,Nonhired,1,0,0,0
+1982,Autumn,Leadership,Nonhired,6,0,0,0
+1982,Autumn,Media,Nonhired,1,0,0,0
+1982,Autumn,Medical & science,Nonhired,3,0,0,0
+1982,Spring,Base camp & support,Nonhired,8,0,0,0
+1982,Spring,Climber,Nonhired,35,11,3,2
+1982,Spring,Hired high-altitude staff,Hired,1,0,0,0
+1982,Spring,Leadership,Nonhired,3,0,0,0
+1982,Spring,Media,Nonhired,2,0,0,0
+1982,Spring,Medical & science,Nonhired,2,0,0,0
+1982,Winter,Climber,Nonhired,14,0,1,1
+1982,Winter,Hired high-altitude staff,Hired,3,0,0,0
+1982,Winter,Leadership,Nonhired,3,1,1,0
+1982,Winter,Medical & science,Nonhired,1,0,0,0
+1983,Autumn,Base camp & support,Nonhired,2,0,0,0
+1983,Autumn,Climber,Nonhired,65,9,1,4
+1983,Autumn,Hired high-altitude staff,Hired,5,0,1,0
+1983,Autumn,Leadership,Nonhired,9,2,1,1
+1983,Autumn,Media,Nonhired,1,0,0,0
+1983,Autumn,Medical & science,Nonhired,5,0,0,0
+1983,Spring,Base camp & support,Nonhired,1,0,0,0
+1983,Spring,Climber,Nonhired,31,5,0,1
+1983,Spring,Hired high-altitude staff,Hired,6,2,0,0
+1983,Spring,Leadership,Nonhired,7,0,0,1
+1983,Spring,Media,Nonhired,3,1,0,0
+1983,Spring,Medical & science,Nonhired,3,0,0,0
+1983,Spring,Unknown,Hired,1,0,0,0
+1983,Winter,Base camp & support,Nonhired,2,0,0,0
+1983,Winter,Climber,Nonhired,5,2,0,0
+1983,Winter,Hired high-altitude staff,Hired,1,1,0,0
+1983,Winter,Leadership,Nonhired,4,1,0,0
+1983,Winter,Medical & science,Nonhired,1,0,0,0
+1984,Autumn,Base camp & support,Nonhired,2,0,0,0
+1984,Autumn,Climber,Nonhired,59,5,3,2
+1984,Autumn,Hired high-altitude staff,Hired,6,1,1,0
+1984,Autumn,Leadership,Nonhired,9,0,1,3
+1984,Autumn,Media,Nonhired,8,0,0,0
+1984,Autumn,Medical & science,Nonhired,5,0,0,0
+1984,Spring,Base camp & support,Nonhired,3,0,0,0
+1984,Spring,Climber,Nonhired,58,8,1,3
+1984,Spring,Hired high-altitude staff,Hired,8,1,2,5
+1984,Spring,Leadership,Nonhired,10,1,1,2
+1984,Spring,Media,Nonhired,6,0,0,0
+1984,Spring,Medical & science,Nonhired,10,0,0,0
+1984,Winter,Base camp & support,Nonhired,2,0,0,0
+1984,Winter,Climber,Nonhired,21,0,0,1
+1984,Winter,Hired high-altitude staff,Hired,1,0,0,0
+1984,Winter,Leadership,Nonhired,4,0,0,0
+1984,Winter,Medical & science,Nonhired,2,0,0,0
+1985,Autumn,Base camp & support,Nonhired,5,0,0,0
+1985,Autumn,Climber,Nonhired,58,6,3,4
+1985,Autumn,Hired high-altitude staff,Hired,4,0,0,0
+1985,Autumn,Leadership,Nonhired,10,1,2,0
+1985,Autumn,Media,Nonhired,2,0,0,0
+1985,Autumn,Medical & science,Nonhired,3,0,1,0
+1985,Spring,Base camp & support,Nonhired,7,0,0,0
+1985,Spring,Climber,Nonhired,42,8,1,2
+1985,Spring,Hired high-altitude staff,Hired,11,8,0,0
+1985,Spring,Leadership,Nonhired,4,1,0,0
+1985,Spring,Media,Nonhired,4,0,0,0
+1985,Spring,Medical & science,Nonhired,1,0,0,0
+1985,Summer,Climber,Nonhired,13,3,0,0
+1985,Summer,Hired high-altitude staff,Hired,3,3,0,0
+1985,Summer,Leadership,Nonhired,2,0,0,0
+1985,Summer,Medical & science,Nonhired,1,0,0,0
+1985,Winter,Climber,Nonhired,36,0,0,1
+1985,Winter,Hired high-altitude staff,Hired,6,0,0,0
+1985,Winter,Leadership,Nonhired,8,0,0,0
+1985,Winter,Medical & science,Nonhired,1,0,0,0
+1986,Autumn,Base camp & support,Nonhired,5,0,0,0
+1986,Autumn,Climber,Nonhired,61,0,0,0
+1986,Autumn,Hired high-altitude staff,Hired,4,0,2,0
+1986,Autumn,Leadership,Nonhired,7,0,0,0
+1986,Autumn,Media,Nonhired,6,0,0,0
+1986,Autumn,Medical & science,Nonhired,2,0,1,0
+1986,Autumn,Other,Nonhired,2,0,0,0
+1986,Spring,Base camp & support,Nonhired,1,0,0,0
+1986,Spring,Climber,Nonhired,31,2,0,2
+1986,Spring,Hired high-altitude staff,Hired,1,0,0,0
+1986,Spring,Leadership,Nonhired,5,0,0,0
+1986,Spring,Medical & science,Nonhired,2,0,0,0
+1986,Summer,Base camp & support,Nonhired,1,0,0,0
+1986,Summer,Climber,Nonhired,14,1,1,0
+1986,Summer,Leadership,Nonhired,3,1,0,0
+1986,Summer,Medical & science,Nonhired,1,0,0,0
+1986,Winter,Climber,Nonhired,8,0,0,0
+1986,Winter,Hired high-altitude staff,Hired,5,0,1,1
+1986,Winter,Leadership,Nonhired,3,0,0,0
+1987,Autumn,Base camp & support,Nonhired,3,0,0,0
+1987,Autumn,Climber,Nonhired,71,0,0,1
+1987,Autumn,Hired high-altitude staff,Hired,4,0,1,0
+1987,Autumn,Leadership,Nonhired,11,0,1,0
+1987,Autumn,Media,Nonhired,6,0,0,0
+1987,Autumn,Medical & science,Nonhired,6,0,0,0
+1987,Spring,Climber,Nonhired,70,0,0,1
+1987,Spring,Hired high-altitude staff,Hired,4,0,0,0
+1987,Spring,Leadership,Nonhired,8,0,1,2
+1987,Spring,Media,Nonhired,4,0,0,0
+1987,Spring,Medical & science,Nonhired,2,0,0,0
+1987,Summer,Climber,Nonhired,6,0,0,0
+1987,Summer,Leadership,Nonhired,3,0,0,0
+1987,Summer,Media,Nonhired,1,0,0,0
+1987,Summer,Medical & science,Nonhired,1,0,0,0
+1987,Winter,Base camp & support,Nonhired,1,0,0,0
+1987,Winter,Climber,Nonhired,9,1,0,2
+1987,Winter,Hired high-altitude staff,Hired,1,1,0,0
+1987,Winter,Leadership,Nonhired,3,0,0,0
+1988,Autumn,Base camp & support,Nonhired,3,0,0,0
+1988,Autumn,Climber,Nonhired,109,16,4,4
+1988,Autumn,Hired high-altitude staff,Hired,14,11,3,0
+1988,Autumn,Leadership,Nonhired,18,4,0,0
+1988,Autumn,Media,Nonhired,3,0,1,0
+1988,Autumn,Medical & science,Nonhired,10,1,0,0
+1988,Spring,Base camp & support,Nonhired,14,0,0,0
+1988,Spring,Climber,Nonhired,124,17,0,5
+1988,Spring,Hired high-altitude staff,Hired,2,0,0,0
+1988,Spring,Leadership,Nonhired,23,1,0,1
+1988,Spring,Media,Nonhired,6,0,0,0
+1988,Spring,Medical & science,Nonhired,4,0,1,0
+1988,Summer,Base camp & support,Nonhired,1,0,0,0
+1988,Summer,Climber,Nonhired,12,0,0,0
+1988,Summer,Leadership,Nonhired,1,0,0,1
+1988,Summer,Media,Nonhired,2,0,0,0
+1988,Summer,Medical & science,Nonhired,3,0,0,0
+1988,Winter,Base camp & support,Nonhired,4,0,0,0
+1988,Winter,Climber,Nonhired,21,0,0,0
+1988,Winter,Hired high-altitude staff,Hired,5,0,1,0
+1988,Winter,Leadership,Nonhired,5,0,0,1
+1988,Winter,Medical & science,Nonhired,2,0,0,0
+1989,Autumn,Base camp & support,Nonhired,8,0,0,0
+1989,Autumn,Climber,Nonhired,142,5,0,6
+1989,Autumn,Hired high-altitude staff,Hired,11,4,0,0
+1989,Autumn,Leadership,Nonhired,18,1,0,0
+1989,Autumn,Medical & science,Nonhired,9,0,0,0
+1989,Spring,Base camp & support,Nonhired,2,0,0,0
+1989,Spring,Climber,Nonhired,63,7,5,0
+1989,Spring,Hired high-altitude staff,Hired,8,6,1,0
+1989,Spring,Leadership,Nonhired,12,1,1,0
+1989,Spring,Media,Nonhired,1,0,0,0
+1989,Spring,Medical & science,Nonhired,4,0,0,0
+1989,Summer,Climber,Nonhired,37,0,0,0
+1989,Summer,Hired high-altitude staff,Hired,2,0,0,0
+1989,Summer,Leadership,Nonhired,4,0,0,0
+1989,Summer,Medical & science,Nonhired,2,0,0,0
+1989,Winter,Base camp & support,Nonhired,1,0,0,0
+1989,Winter,Climber,Nonhired,21,0,0,2
+1989,Winter,Hired high-altitude staff,Hired,1,0,1,0
+1989,Winter,Leadership,Nonhired,5,0,0,0
+1990,Autumn,Climber,Nonhired,105,18,2,5
+1990,Autumn,Hired high-altitude staff,Hired,16,10,2,1
+1990,Autumn,Leadership,Nonhired,17,3,0,3
+1990,Autumn,Media,Nonhired,2,0,0,0
+1990,Autumn,Medical & science,Nonhired,5,0,0,0
+1990,Spring,Base camp & support,Nonhired,9,0,0,0
+1990,Spring,Climber,Nonhired,88,33,0,3
+1990,Spring,Hired high-altitude staff,Hired,10,4,0,0
+1990,Spring,Leadership,Nonhired,15,4,0,0
+1990,Spring,Media,Nonhired,2,0,0,0
+1990,Spring,Medical & science,Nonhired,7,0,0,0
+1991,Autumn,Base camp & support,Nonhired,2,0,0,0
+1991,Autumn,Climber,Nonhired,106,7,0,4
+1991,Autumn,Hired high-altitude staff,Hired,6,0,0,0
+1991,Autumn,Leadership,Nonhired,16,1,0,1
+1991,Autumn,Media,Nonhired,4,0,0,0
+1991,Autumn,Medical & science,Nonhired,10,0,0,0
+1991,Spring,Base camp & support,Nonhired,5,0,0,0
+1991,Spring,Climber,Nonhired,123,16,2,5
+1991,Spring,Hired high-altitude staff,Hired,12,8,0,0
+1991,Spring,Leadership,Nonhired,23,6,0,0
+1991,Spring,Media,Nonhired,3,0,0,0
+1991,Spring,Medical & science,Nonhired,10,0,0,1
+1991,Summer,Climber,Nonhired,9,0,0,0
+1991,Summer,Hired high-altitude staff,Hired,2,0,0,0
+1991,Summer,Leadership,Nonhired,1,0,0,0
+1991,Summer,Medical & science,Nonhired,1,0,0,0
+1991,Winter,Climber,Nonhired,26,0,0,0
+1991,Winter,Hired high-altitude staff,Hired,3,0,0,0
+1991,Winter,Leadership,Nonhired,8,0,0,0
+1992,Autumn,Base camp & support,Hired,1,0,1,0
+1992,Autumn,Base camp & support,Nonhired,1,0,0,0
+1992,Autumn,Climber,Nonhired,137,22,0,6
+1992,Autumn,Hired high-altitude staff,Hired,14,4,1,0
+1992,Autumn,Leadership,Nonhired,20,6,0,2
+1992,Autumn,Medical & science,Nonhired,7,0,0,0
+1992,Spring,Base camp & support,Nonhired,7,0,0,0
+1992,Spring,Climber,Nonhired,161,29,2,5
+1992,Spring,Hired high-altitude staff,Hired,35,18,2,1
+1992,Spring,Leadership,Nonhired,32,11,1,3
+1992,Spring,Media,Nonhired,4,0,0,0
+1992,Spring,Medical & science,Nonhired,12,0,0,0
+1992,Winter,Base camp & support,Nonhired,2,0,0,0
+1992,Winter,Climber,Nonhired,14,0,0,1
+1992,Winter,Hired high-altitude staff,Hired,3,0,1,0
+1992,Winter,Leadership,Nonhired,3,0,0,0
+1992,Winter,Medical & science,Nonhired,1,0,0,0
+1993,Autumn,Base camp & support,Nonhired,3,0,0,0
+1993,Autumn,Climber,Nonhired,68,13,1,1
+1993,Autumn,Hired high-altitude staff,Hired,18,15,0,0
+1993,Autumn,Leadership,Nonhired,14,5,0,0
+1993,Autumn,Medical & science,Nonhired,7,0,1,0
+1993,Spring,Base camp & support,Nonhired,13,3,0,0
+1993,Spring,Climber,Nonhired,147,35,3,1
+1993,Spring,Hired high-altitude staff,Hired,47,39,1,1
+1993,Spring,Leadership,Nonhired,38,12,1,1
+1993,Spring,Media,Nonhired,3,0,0,0
+1993,Spring,Medical & science,Nonhired,7,1,0,0
+1993,Spring,Other,Nonhired,1,0,0,0
+1993,Summer,Climber,Nonhired,6,0,0,1
+1993,Summer,Leadership,Nonhired,2,0,0,0
+1993,Summer,Medical & science,Nonhired,1,0,0,0
+1993,Winter,Climber,Nonhired,6,5,0,0
+1993,Winter,Leadership,Nonhired,3,1,0,0
+1993,Winter,Medical & science,Nonhired,1,0,0,0
+1994,Autumn,Base camp & support,Nonhired,3,0,0,0
+1994,Autumn,Climber,Nonhired,78,3,0,2
+1994,Autumn,Hired high-altitude staff,Hired,15,5,1,0
+1994,Autumn,Leadership,Nonhired,16,0,0,0
+1994,Autumn,Media,Nonhired,1,0,0,0
+1994,Autumn,Medical & science,Nonhired,6,0,0,0
+1994,Spring,Base camp & support,Nonhired,5,0,0,0
+1994,Spring,Climber,Nonhired,100,21,2,3
+1994,Spring,Hired high-altitude staff,Hired,28,17,1,1
+1994,Spring,Leadership,Nonhired,24,5,1,1
+1994,Spring,Medical & science,Nonhired,7,0,0,1
+1994,Summer,Climber,Nonhired,6,0,0,1
+1994,Summer,Hired high-altitude staff,Hired,3,0,0,0
+1994,Summer,Leadership,Nonhired,2,0,0,1
+1995,Autumn,Climber,Nonhired,30,5,0,1
+1995,Autumn,Hired high-altitude staff,Hired,10,4,2,0
+1995,Autumn,Leadership,Nonhired,13,0,0,2
+1995,Autumn,Media,Nonhired,3,0,0,0
+1995,Autumn,Medical & science,Nonhired,3,0,1,0
+1995,Spring,Base camp & support,Nonhired,6,0,0,0
+1995,Spring,Climber,Nonhired,145,40,0,6
+1995,Spring,Hired high-altitude staff,Hired,38,24,1,1
+1995,Spring,Leadership,Nonhired,26,8,0,1
+1995,Spring,Medical & science,Nonhired,10,1,0,0
+1995,Spring,Unknown,Hired,1,0,0,0
+1995,Summer,Climber,Nonhired,8,0,0,0
+1995,Summer,Hired high-altitude staff,Hired,2,0,0,0
+1995,Summer,Leadership,Nonhired,3,0,0,0
+1996,Autumn,Climber,Nonhired,44,3,1,3
+1996,Autumn,Hired high-altitude staff,Hired,16,8,2,0
+1996,Autumn,Leadership,Nonhired,7,0,0,0
+1996,Autumn,Medical & science,Nonhired,3,0,0,0
+1996,Autumn,Other,Nonhired,2,0,0,0
+1996,Spring,Base camp & support,Nonhired,6,0,0,0
+1996,Spring,Climber,Nonhired,208,41,9,7
+1996,Spring,Hired high-altitude staff,Hired,46,33,1,0
+1996,Spring,Leadership,Nonhired,37,11,2,2
+1996,Spring,Media,Nonhired,10,0,0,0
+1996,Spring,Medical & science,Nonhired,15,2,0,1
+1996,Summer,Climber,Nonhired,5,0,0,0
+1996,Summer,Hired high-altitude staff,Hired,2,0,0,0
+1996,Summer,Leadership,Nonhired,1,0,0,0
+1997,Autumn,Base camp & support,Nonhired,4,0,0,0
+1997,Autumn,Climber,Nonhired,62,0,0,4
+1997,Autumn,Hired high-altitude staff,Hired,20,0,0,0
+1997,Autumn,Leadership,Nonhired,15,0,1,1
+1997,Autumn,Media,Nonhired,2,0,0,0
+1997,Autumn,Medical & science,Nonhired,4,0,0,0
+1997,Spring,Base camp & support,Nonhired,10,0,0,0
+1997,Spring,Climber,Nonhired,183,46,4,8
+1997,Spring,Hired high-altitude staff,Hired,40,31,3,0
+1997,Spring,Leadership,Nonhired,39,7,1,0
+1997,Spring,Media,Nonhired,5,0,0,0
+1997,Spring,Medical & science,Nonhired,13,1,0,0
+1998,Autumn,Base camp & support,Nonhired,2,0,0,0
+1998,Autumn,Climber,Nonhired,19,2,0,2
+1998,Autumn,Hired high-altitude staff,Hired,14,0,0,0
+1998,Autumn,Leadership,Nonhired,10,1,0,1
+1998,Autumn,Medical & science,Nonhired,1,0,0,0
+1998,Spring,Base camp & support,Nonhired,11,0,0,0
+1998,Spring,Climber,Nonhired,172,51,2,5
+1998,Spring,Hired high-altitude staff,Hired,58,47,0,1
+1998,Spring,Leadership,Nonhired,43,15,2,4
+1998,Spring,Media,Nonhired,1,0,0,0
+1998,Spring,Medical & science,Nonhired,12,3,0,0
+1999,Autumn,Climber,Nonhired,24,0,0,0
+1999,Autumn,Hired high-altitude staff,Hired,5,0,0,0
+1999,Autumn,Leadership,Nonhired,4,0,0,0
+1999,Autumn,Medical & science,Nonhired,2,0,0,0
+1999,Spring,Base camp & support,Nonhired,6,0,0,0
+1999,Spring,Climber,Nonhired,134,57,3,7
+1999,Spring,Hired high-altitude staff,Hired,58,44,0,0
+1999,Spring,Leadership,Nonhired,38,14,1,3
+1999,Spring,Media,Nonhired,4,0,0,0
+1999,Spring,Medical & science,Nonhired,7,0,0,0
+1999,Spring,Other,Nonhired,1,0,0,0
+1999,Winter,Hired high-altitude staff,Hired,1,0,0,1
+1999,Winter,Leadership,Nonhired,1,0,0,0
+2000,Autumn,Climber,Nonhired,34,8,0,0
+2000,Autumn,Hired high-altitude staff,Hired,8,2,0,0
+2000,Autumn,Leadership,Nonhired,7,2,0,0
+2000,Autumn,Media,Nonhired,1,0,0,0
+2000,Autumn,Medical & science,Nonhired,2,0,0,0
+2000,Spring,Base camp & support,Hired,1,0,0,0
+2000,Spring,Base camp & support,Nonhired,20,0,0,0
+2000,Spring,Climber,Nonhired,243,52,1,15
+2000,Spring,Hired high-altitude staff,Hired,91,60,0,2
+2000,Spring,Hired high-altitude staff,Nonhired,1,0,0,0
+2000,Spring,Leadership,Nonhired,75,20,1,6
+2000,Spring,Media,Nonhired,5,0,0,0
+2000,Spring,Medical & science,Nonhired,12,1,0,1
+2001,Autumn,Base camp & support,Nonhired,2,0,0,0
+2001,Autumn,Climber,Nonhired,20,0,0,1
+2001,Autumn,Hired high-altitude staff,Hired,1,0,0,0
+2001,Autumn,Leadership,Nonhired,4,0,0,1
+2001,Autumn,Medical & science,Nonhired,2,0,1,0
+2001,Spring,Base camp & support,Nonhired,16,0,0,0
+2001,Spring,Climber,Nonhired,239,81,2,4
+2001,Spring,Hired high-altitude staff,Hired,96,74,1,0
+2001,Spring,Leadership,Nonhired,62,27,1,0
+2001,Spring,Media,Nonhired,2,0,0,0
+2001,Spring,Medical & science,Nonhired,12,0,0,0
+2001,Spring,Other,Nonhired,12,0,0,0
+2002,Autumn,Base camp & support,Nonhired,1,0,0,0
+2002,Autumn,Climber,Nonhired,10,0,0,0
+2002,Autumn,Hired high-altitude staff,Hired,7,3,0,0
+2002,Autumn,Leadership,Nonhired,6,1,1,0
+2002,Spring,Base camp & support,Nonhired,2,0,0,0
+2002,Spring,Climber,Nonhired,157,52,2,10
+2002,Spring,Hired high-altitude staff,Hired,76,65,0,0
+2002,Spring,Leadership,Nonhired,58,35,0,5
+2002,Spring,Medical & science,Nonhired,3,2,0,0
+2003,Autumn,Climber,Nonhired,4,0,0,1
+2003,Autumn,Hired high-altitude staff,Hired,4,0,0,0
+2003,Autumn,Leadership,Nonhired,1,0,0,0
+2003,Spring,Base camp & support,Nonhired,8,0,0,0
+2003,Spring,Climber,Nonhired,346,102,1,26
+2003,Spring,Hired high-altitude staff,Hired,163,130,1,0
+2003,Spring,Leadership,Nonhired,99,29,1,10
+2003,Spring,Media,Nonhired,5,0,1,0
+2003,Spring,Medical & science,Nonhired,19,3,0,1
+2003,Summer,Base camp & support,Nonhired,1,0,0,0
+2003,Summer,Climber,Nonhired,6,0,0,0
+2003,Summer,Hired high-altitude staff,Hired,2,0,0,0
+2003,Summer,Leadership,Nonhired,2,0,0,0
+2004,Autumn,Climber,Nonhired,6,0,0,0
+2004,Autumn,Leadership,Nonhired,3,0,0,0
+2004,Spring,Base camp & support,Nonhired,10,0,0,0
+2004,Spring,Climber,Nonhired,275,125,5,6
+2004,Spring,Hired high-altitude staff,Hired,181,166,0,2
+2004,Spring,Leadership,Nonhired,81,43,2,3
+2004,Spring,Media,Nonhired,9,0,0,0
+2004,Spring,Medical & science,Nonhired,10,1,0,0
+2005,Autumn,Climber,Nonhired,1,0,0,0
+2005,Autumn,Hired high-altitude staff,Hired,1,0,0,1
+2005,Autumn,Leadership,Nonhired,1,0,0,0
+2005,Spring,Base camp & support,Nonhired,9,0,0,0
+2005,Spring,Climber,Nonhired,342,123,5,10
+2005,Spring,Hired high-altitude staff,Hired,200,147,0,1
+2005,Spring,Leadership,Nonhired,109,36,1,7
+2005,Spring,Medical & science,Nonhired,11,1,0,0
+2006,Autumn,Climber,Nonhired,8,4,0,0
+2006,Autumn,Hired high-altitude staff,Hired,11,9,0,0
+2006,Autumn,Leadership,Nonhired,5,1,0,0
+2006,Spring,Base camp & support,Nonhired,4,1,0,0
+2006,Spring,Climber,Nonhired,346,168,4,12
+2006,Spring,Hired high-altitude staff,Hired,283,234,4,3
+2006,Spring,Leadership,Nonhired,117,63,3,3
+2006,Spring,Media,Nonhired,3,1,0,0
+2006,Spring,Medical & science,Nonhired,9,2,0,0
+2007,Autumn,Climber,Nonhired,7,0,0,0
+2007,Autumn,Hired high-altitude staff,Hired,1,0,0,0
+2007,Autumn,Leadership,Nonhired,2,0,0,0
+2007,Autumn,Media,Nonhired,7,0,0,0
+2007,Spring,Base camp & support,Nonhired,23,0,0,0
+2007,Spring,Climber,Nonhired,433,253,6,10
+2007,Spring,Hired high-altitude staff,Hired,342,297,1,0
+2007,Spring,Leadership,Nonhired,115,60,0,3
+2007,Spring,Media,Nonhired,2,0,0,0
+2007,Spring,Medical & science,Nonhired,6,1,0,0
+2008,Autumn,Climber,Nonhired,15,0,0,1
+2008,Autumn,Hired high-altitude staff,Hired,12,0,0,2
+2008,Autumn,Leadership,Nonhired,5,0,0,3
+2008,Autumn,Media,Nonhired,2,0,0,0
+2008,Autumn,Medical & science,Nonhired,1,0,0,0
+2008,Spring,Base camp & support,Nonhired,1,0,0,0
+2008,Spring,Climber,Nonhired,307,187,1,2
+2008,Spring,Hired high-altitude staff,Hired,220,196,0,3
+2008,Spring,Leadership,Nonhired,67,45,0,2
+2008,Spring,Medical & science,Nonhired,3,0,0,0
+2008,Spring,Other,Nonhired,1,0,0,0
+2009,Autumn,Base camp & support,Nonhired,6,0,0,0
+2009,Autumn,Climber,Nonhired,31,0,0,0
+2009,Autumn,Hired high-altitude staff,Hired,5,0,0,0
+2009,Autumn,Leadership,Nonhired,4,0,0,0
+2009,Autumn,Medical & science,Nonhired,1,0,0,0
+2009,Spring,Base camp & support,Hired,1,0,1,0
+2009,Spring,Base camp & support,Nonhired,12,1,0,0
+2009,Spring,Climber,Nonhired,334,182,2,7
+2009,Spring,Hired high-altitude staff,Hired,297,234,1,0
+2009,Spring,Leadership,Nonhired,92,41,1,2
+2009,Spring,Media,Nonhired,3,3,0,0
+2009,Spring,Medical & science,Nonhired,9,2,0,0
+2010,Autumn,Base camp & support,Nonhired,1,0,0,0
+2010,Autumn,Climber,Nonhired,3,0,0,0
+2010,Autumn,Hired high-altitude staff,Hired,5,5,0,0
+2010,Autumn,Leadership,Nonhired,4,1,0,0
+2010,Autumn,Media,Nonhired,1,0,0,0
+2010,Spring,Base camp & support,Hired,1,1,0,0
+2010,Spring,Base camp & support,Nonhired,4,0,0,0
+2010,Spring,Climber,Nonhired,330,192,2,6
+2010,Spring,Hired high-altitude staff,Hired,336,268,0,1
+2010,Spring,Leadership,Nonhired,101,64,1,3
+2010,Spring,Media,Nonhired,1,0,0,0
+2010,Spring,Medical & science,Nonhired,3,1,0,0
+2011,Autumn,Climber,Nonhired,3,0,0,0
+2011,Autumn,Hired high-altitude staff,Hired,4,0,0,0
+2011,Autumn,Leadership,Nonhired,4,0,0,0
+2011,Spring,Base camp & support,Nonhired,6,0,0,0
+2011,Spring,Climber,Nonhired,327,196,2,3
+2011,Spring,Hired high-altitude staff,Hired,375,290,0,0
+2011,Spring,Leadership,Nonhired,116,55,2,1
+2011,Spring,Media,Nonhired,1,0,0,0
+2011,Spring,Medical & science,Nonhired,1,0,0,0
+2012,Autumn,Climber,Nonhired,10,0,0,0
+2012,Autumn,Hired high-altitude staff,Hired,7,0,0,0
+2012,Autumn,Leadership,Nonhired,3,0,0,1
+2012,Spring,Base camp & support,Nonhired,3,0,0,0
+2012,Spring,Climber,Nonhired,394,216,3,4
+2012,Spring,Hired high-altitude staff,Hired,345,295,3,3
+2012,Spring,Leadership,Nonhired,108,60,4,4
+2012,Spring,Media,Nonhired,1,1,0,0
+2012,Spring,Medical & science,Nonhired,1,1,0,0
+2013,Spring,Base camp & support,Nonhired,7,0,0,0
+2013,Spring,Climber,Nonhired,373,246,2,5
+2013,Spring,Hired high-altitude staff,Hired,408,366,4,0
+2013,Spring,Leadership,Hired,2,1,0,0
+2013,Spring,Leadership,Nonhired,107,63,2,1
+2013,Spring,Medical & science,Nonhired,5,2,0,0
+2014,Spring,Base camp & support,Nonhired,2,0,0,0
+2014,Spring,Climber,Nonhired,322,46,0,2
+2014,Spring,Hired high-altitude staff,Hired,116,79,17,0
+2014,Spring,Leadership,Nonhired,78,8,0,1
+2014,Spring,Medical & science,Nonhired,1,0,0,0
+2015,Autumn,Hired high-altitude staff,Hired,5,0,0,0
+2015,Autumn,Leadership,Nonhired,1,0,0,0
+2015,Autumn,Media,Nonhired,1,0,0,0
+2015,Spring,Base camp & support,Hired,6,0,6,0
+2015,Spring,Base camp & support,Nonhired,1,0,0,0
+2015,Spring,Climber,Nonhired,422,0,2,3
+2015,Spring,Hired high-altitude staff,Hired,374,0,5,1
+2015,Spring,Leadership,Nonhired,88,0,0,1
+2015,Spring,Media,Nonhired,3,0,0,0
+2015,Spring,Medical & science,Nonhired,2,0,1,0
+2015,Spring,Other,Nonhired,1,0,0,0
+2016,Autumn,Climber,Nonhired,4,0,0,0
+2016,Autumn,Leadership,Nonhired,2,0,0,0
+2016,Spring,Base camp & support,Nonhired,4,0,0,0
+2016,Spring,Climber,Nonhired,350,254,4,17
+2016,Spring,Hired high-altitude staff,Hired,428,365,0,0
+2016,Spring,Leadership,Nonhired,84,58,1,3
+2016,Spring,Media,Nonhired,2,1,0,0
+2016,Spring,Medical & science,Nonhired,6,2,0,0
+2016,Winter,Climber,Nonhired,1,0,0,0
+2016,Winter,Hired high-altitude staff,Hired,11,0,0,2
+2016,Winter,Leadership,Nonhired,1,0,0,0
+2017,Spring,Base camp & support,Hired,1,0,1,0
+2017,Spring,Base camp & support,Nonhired,4,0,0,0
+2017,Spring,Climber,Hired,2,2,0,0
+2017,Spring,Climber,Nonhired,433,265,1,21
+2017,Spring,Hired high-altitude staff,Hired,415,358,0,3
+2017,Spring,Leadership,Nonhired,100,53,4,3
+2017,Spring,Media,Nonhired,2,1,0,0
+2017,Spring,Medical & science,Nonhired,4,1,0,0
+2017,Winter,Climber,Nonhired,1,0,0,0
+2017,Winter,Hired high-altitude staff,Hired,7,0,0,0
+2017,Winter,Leadership,Nonhired,1,0,0,0
+2018,Spring,Base camp & support,Hired,1,1,0,0
+2018,Spring,Base camp & support,Nonhired,5,0,0,0
+2018,Spring,Climber,Hired,1,0,0,1
+2018,Spring,Climber,Nonhired,471,338,1,12
+2018,Spring,Hired high-altitude staff,Hired,461,413,3,1
+2018,Spring,Leadership,Nonhired,87,57,1,4
+2018,Spring,Media,Nonhired,1,0,0,0
+2018,Spring,Medical & science,Nonhired,2,0,0,0
+2019,Spring,Base camp & support,Nonhired,5,0,0,0
+2019,Spring,Climber,Hired,4,2,0,0
+2019,Spring,Climber,Nonhired,446,335,10,9
+2019,Spring,Hired high-altitude staff,Hired,525,470,1,2
+2019,Spring,Leadership,Nonhired,97,63,0,2
+2019,Spring,Media,Hired,1,1,0,0
+2019,Spring,Media,Nonhired,3,0,0,0
+2019,Spring,Medical & science,Nonhired,2,0,0,0
