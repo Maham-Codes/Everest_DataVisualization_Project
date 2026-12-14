@@ -2,15 +2,15 @@
 
 **A century of ambition, achievement and human cost · 1921–2019**
 
-![Streamlit overview](accessibility/streamlit/overview.png)
+![A century of ambition, achievement and human cost](Everest.png)
 
 We have always been fascinated by mountains. When we think about Everest, the first image that comes to mind is usually a climber standing on the summit. But what happens before that moment? Who gets there, who helps them, and what changes when thousands of people begin attempting the same extraordinary challenge?
 
 We explored the Himalayan Database to find out. What began as a simple question became a story about a changing mountain, the limitations of historical records and the people behind each recorded outcome.
 
-| 21,813 member records | 2,145 expeditions | 10,036 recorded successes | 306 recorded deaths |
-|---|---|---|---|
-| 1921–2019 | 73 observed years | 46.0% recorded success | 1.40% recorded death proportion |
+| 21,813 member records | 2,145 expeditions | 10,036 recorded successes | 306 recorded deaths             |
+| --------------------- | ----------------- | ------------------------- | ------------------------------- |
+| 1921–2019             | 73 observed years | 46.0% recorded success    | 1.40% recorded death proportion |
 
 One record represents a person on an expedition, not necessarily a unique individual or a summit attempt. All percentages describe recorded members, not individual climbing probabilities.
 
@@ -58,25 +58,25 @@ The recorded male-versus-female success odds ratio changed from 1.32 in all reco
 
 ## From insights to actions
 
-| Evidence | Responsible next step |
-|---|---|
-| Historical success and mortality proportions changed | Review operational and recording changes; monitor counts alongside rates |
+| Evidence                                                                    | Responsible next step                                                        |
+| --------------------------------------------------------------------------- | ---------------------------------------------------------------------------- |
+| Historical success and mortality proportions changed                        | Review operational and recording changes; monitor counts alongside rates     |
 | Oxygen association persists in restricted and within-expedition comparisons | Investigate exposure timing and logistics; avoid causal or predictive claims |
-| Demographic association changes with population and adjustment | Use comparable populations and uncertainty, not crude rankings |
-| Hired personnel show distinct recorded outcomes | Improve documentation of roles and exposure |
-| Breakpoint is unstable and fatality comparisons are sparse | Seek independent historical evidence and stronger coverage |
-| Expedition clustering quality gate fails | Do not market unsupported expedition profiles |
+| Demographic association changes with population and adjustment              | Use comparable populations and uncertainty, not crude rankings               |
+| Hired personnel show distinct recorded outcomes                             | Improve documentation of roles and exposure                                  |
+| Breakpoint is unstable and fatality comparisons are sparse                  | Seek independent historical evidence and stronger coverage                   |
+| Expedition clustering quality gate fails                                    | Do not market unsupported expedition profiles                                |
 
 [Full evidence ledger](narrative_outputs/final_evidence_ledger.csv) · [Analysis and visualization catalogue](docs/04_visualization_and_analysis.md)
 
 ## Explore the project
 
-| Notebook | Purpose |
-|---|---|
-| [01 Cleaning](01_everest_cleaning.ipynb) | Inspect, clean, validate and aggregate |
-| [02 EDA](02_everest_eda.ipynb) | Explore patterns and engineer analysis features |
+| Notebook                                                     | Purpose                                                        |
+| ------------------------------------------------------------ | -------------------------------------------------------------- |
+| [01 Cleaning](01_everest_cleaning.ipynb)                     | Inspect, clean, validate and aggregate                         |
+| [02 EDA](02_everest_eda.ipynb)                               | Explore patterns and engineer analysis features                |
 | [03 Advanced analytics](03_everest_advanced_analytics.ipynb) | Quantify associations and uncertainty; evaluate evidence gates |
-| [04 Narrative](04_everest_narrative.ipynb) | Assemble evidence into a coherent visual story |
+| [04 Narrative](04_everest_narrative.ipynb)                   | Assemble evidence into a coherent visual story                 |
 
 There are 46 standalone interactive Plotly HTML exports across the three analysis notebooks, accompanied by Matplotlib PNGs and tables. For an interactive example, download [the historical year grid HTML](narrative_outputs/glacier_edition/plotly/19_year_grid.html) and open it in a browser. GitHub's file preview does not execute these interactive charts.
 
@@ -97,13 +97,13 @@ For full reproduction, open the four notebooks in Jupyter or VS Code and run the
 
 Curious about how we got here? Follow the journey through the data, from the first raw records to the final visualizations.
 
-| Explore | What you will find |
-|---|---|
-| [Finding our mountain](docs/01_dataset_selection.md) | Where the records come from and what they mean |
-| [Preparing for the expedition](docs/02_data_preparation.md) | How we cleaned the data without losing people from the story |
-| [Seeing the bigger picture](docs/03_data_reduction.md) | How we turned thousands of records into useful summaries |
-| [Beyond the summit](docs/04_visualization_and_analysis.md) | Our visual discoveries, statistical evidence and interactive explorer |
-| [Telling the story responsibly](docs/05_ethics_and_design.md) | Accessibility, ethical design and the limits of our evidence |
+| Explore                                                       | What you will find                                                    |
+| ------------------------------------------------------------- | --------------------------------------------------------------------- |
+| [Finding our mountain](docs/01_dataset_selection.md)          | Where the records come from and what they mean                        |
+| [Preparing for the expedition](docs/02_data_preparation.md)   | How we cleaned the data without losing people from the story          |
+| [Seeing the bigger picture](docs/03_data_reduction.md)        | How we turned thousands of records into useful summaries              |
+| [Beyond the summit](docs/04_visualization_and_analysis.md)    | Our visual discoveries, statistical evidence and interactive explorer |
+| [Telling the story responsibly](docs/05_ethics_and_design.md) | Accessibility, ethical design and the limits of our evidence          |
 
 ## A story everyone should be able to explore
 
@@ -113,4 +113,4 @@ Our Glacier theme combines clear typography, a blue sequential palette, distinct
 
 The records come from [The Himalayan Database](https://www.himalayandatabase.com/) via [TidyTuesday](https://github.com/rfordatascience/tidytuesday), as documented in our [cleaning notes](CLEANING_REPORT.md). Historical coverage varies, and these observations end in 2019. Our results describe recorded outcomes, not predictions or personal climbing safety guidance. The original data source's redistribution terms and privacy considerations apply to member-level records.
 
-*Everest may be measured in metres, but its story cannot be measured by altitude alone. The summit is only one part of the journey.*
+_Everest may be measured in metres, but its story cannot be measured by altitude alone. The summit is only one part of the journey._
